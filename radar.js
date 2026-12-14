@@ -6,7 +6,7 @@
     room:  { bg: '#04070b', accent: '40, 150, 255', core: '170, 215, 255' },
   };
   // Only the digest lives here; the room's hash rotates daily (scripts/rotate-room.mjs).
-  const ROOM_SHA256 = 'f2633baf4514f19de0f86d1191d25b2715045c2bc5525f685ac0e0c12cbe7d40';
+  const ROOM_SHA256 = '9a95695c8effdafddc6fea863bcc28ac1b5c6edb6e4335ab5ebde3c9502de36b';
   const CELL = 28;          // grid cell, CSS px
   const MAJOR_EVERY = 4;    // every Nth line is brighter
   const TRAIL = 220;        // lit wake behind the bar, CSS px
